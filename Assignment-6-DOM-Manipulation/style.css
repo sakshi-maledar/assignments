@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 35px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #eaf2ff, #f6edff);
+  color: #20243a;
+}
+.container { width: min(760px, 100%); margin: 0 auto; display: grid; gap: 28px; }
+.card {
+  background: #fff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(44, 48, 90, 0.12);
+}
+h1 { text-align: center; margin: 0 0 24px; font-size: 27px; }
+.counter-value {
+  background: #f0f1f5;
+  border-radius: 14px;
+  text-align: center;
+  padding: 22px;
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 22px;
+  color: #111;
+}
+.button-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn { border: 0; border-radius: 9px; padding: 13px 20px; color: white; font-size: 16px; font-weight: 700; cursor: pointer; transition: opacity .2s, transform .2s; }
+.btn:hover { opacity: .9; transform: translateY(-1px); }
+.btn:focus-visible, input:focus-visible { outline: 3px solid #9bbcff; outline-offset: 2px; }
+.danger { background: #d93025; }
+.success { background: #218838; }
+.neutral { background: #62666d; }
+.purple { background: #7135c9; white-space: nowrap; }
+.hint { text-align: center; color: #697084; margin: 18px 0 0; font-size: 14px; }
+.task-form { display: flex; gap: 12px; }
+.task-form input { flex: 1; min-width: 0; border: 1px solid #c9ccd5; border-radius: 9px; padding: 13px 14px; font-size: 16px; }
+.task-summary { display: flex; gap: 12px; margin: 20px 0; }
+.task-summary span { flex: 1; background: #edf4ff; padding: 13px; border-radius: 9px; text-align: center; color: #244b91; }
+.task-summary span + span { background: #eaf8ed; color: #216b35; }
+.empty-message { text-align: center; color: #777; }
+.task-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.task-item { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid #e0e2e8; border-radius: 10px; }
+.task-item.completed { background: #effaf0; }
+.task-item input[type="checkbox"] { width: 19px; height: 19px; cursor: pointer; }
+.task-text { flex: 1; overflow-wrap: anywhere; }
+.task-item.completed .task-text { text-decoration: line-through; color: #777; }
+.delete-btn { background: #d93025; border: 0; color: white; border-radius: 7px; padding: 8px 11px; cursor: pointer; font-size: 15px; }
+@media (max-width: 520px) {
+  .card { padding: 20px; }
+  .task-form { flex-direction: column; }
+  .task-summary { flex-direction: column; }
+  .counter-value { font-size: 52px; }
+}
